@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of a Creative Developer" />
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <header class="glass-nav">
+      <nav>
+        <div class="logo">Dev<span class="highlight">Port</span></div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1>Crafting <span class="gradient-text">Digital</span> <br/>Experiences</h1>
+          <p>I am a passionate developer creating beautiful, interactive web applications with modern technologies.</p>
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <h2>About <span class="highlight">Me</span></h2>
+        <div class="about-card glass-card">
+          <p>I blend creative design with technical excellence to build dynamic web solutions. With a keen eye for aesthetics and a focus on user experience, I transform concepts into stunning visual realities.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h2>Selected <span class="highlight">Projects</span></h2>
+        <div class="project-grid">
+          <div class="project-card glass-card">
+            <div class="project-content">
+              <h3>E-commerce App</h3>
+              <p>A full-stack application with seamless checkout and beautiful animations.</p>
+            </div>
+            <div class="project-hover">Explore</div>
+          </div>
+          <div class="project-card glass-card">
+            <div class="project-content">
+              <h3>Dashboard UI</h3>
+              <p>An analytics dashboard featuring complex data visualization.</p>
+            </div>
+            <div class="project-hover">Explore</div>
+          </div>
+          <div class="project-card glass-card">
+            <div class="project-content">
+              <h3>AI Platform</h3>
+              <p>A responsive landing page for an upcoming AI product.</p>
+            </div>
+            <div class="project-hover">Explore</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Get In <span class="highlight">Touch</span></h2>
+        <form class="contact-form glass-card">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full">Send Message</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2026 DevPort. Designed with precision.</p>
+    </footer>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
